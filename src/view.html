@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jujube Markdown</title><style>/*css*/</style></head>
+<body>
+<header>
+<button id="toc" title="文档大纲" aria-label="文档大纲" aria-expanded="false"><svg viewBox="0 0 20 20"><path d="M3 5h1m3 0h10M3 10h1m3 0h7M3 15h1m3 0h10"/></svg></button>
+<nav aria-label="显示模式"><button id="read" aria-pressed="true">阅读</button><button id="live" aria-pressed="false">即时编辑</button><button id="edit" aria-pressed="false">源码</button></nav>
+<div class="spacer"></div>
+<button id="notes" hidden title="汇总批注"><span>批注 </span><b id="total"></b></button>
+<button id="find" title="文档搜索 (⌘F / ⌃⇧F)" aria-label="文档搜索"><svg viewBox="0 0 20 20"><circle cx="8.5" cy="8.5" r="5.8"/><path d="m13 13 4 4"/></svg></button>
+<button id="more" aria-label="格式工具" title="格式工具">Aa</button>
+<button id="save" title="保存 (⌘S)" disabled>保存</button>
+</header>
+<section id="search" hidden><input id="query" aria-label="搜索内容" placeholder="搜索文档" autocomplete="off"><small id="count"></small><button id="prev" title="上一处">↑</button><button id="next" title="下一处">↓</button><button id="closeFind" aria-label="关闭搜索">×</button></section>
+<div id="status" role="status"></div>
+<aside id="outline" hidden></aside>
+<div id="bar" role="toolbar" aria-label="文字格式" hidden>
+<div id="chatActions"><button id="toChat" title="将选中文段加入当前聊天草稿">添加到对话</button><button id="askEdit" title="为选区填写修改要求">编辑</button></div>
+<button id="bold" data-fmt="b" aria-label="加粗" title="加粗 (⌘B / ⌃⇧B)">B</button>
+<button data-fmt="i" title="斜体 (⌘I / ⌃⇧I)"><i>I</i></button>
+<button data-fmt="u" title="下划线 (⌘U / ⌃⇧U)"><u>U</u></button>
+<button data-fmt="d" title="删除线"><s>S</s></button>
+<button data-fmt="e" title="行内代码 (⌘E)">&lt;/&gt;</button>
+<button data-fmt="k" title="链接 (⌘K / ⌃⇧K)">链接</button>
+<button data-fmt="h" title="标题级别 (⌘1–6)">H⌄</button>
+<button data-fmt="list" title="列表">列表</button><button data-fmt="quote" title="引用">引用</button>
+<button data-fmt="table" title="插入表格">表格</button>
+<button id="insertPicture" data-fmt="" title="插入本地图片">图片</button>
+<div id="typeSize" hidden><span>阅读字号</span><button id="smaller" aria-label="减小字号">−</button><output id="pixels"></output><button id="larger" aria-label="增大字号">＋</button><button id="resetSize">默认</button></div>
+</div>
+<div id="draftNotice" role="status" hidden></div>
+<dialog id="request" aria-labelledby="requestTitle">
+<h3 id="requestTitle">编辑选区</h3>
+<div id="requestNote"></div>
+<div id="excerpt"></div>
+<textarea id="instruction" placeholder="希望怎么改这段文字？" aria-label="修改要求" rows="3"></textarea>
+<textarea id="manual" aria-label="可复制的引用" rows="7" readonly hidden></textarea>
+<footer><button id="draftCancel">取消</button><button id="stage">暂存批注</button><button id="draftAdd">添加到草稿</button></footer>
+</dialog>
+<div id="markers"></div>
+<dialog id="review" aria-labelledby="reviewTitle">
+<h3 id="reviewTitle">批注汇总</h3>
+<div id="reviewTip"></div>
+<div id="reviewList"></div>
+<footer><button id="continue">继续阅读</button><button id="batch">全部加入草稿</button></footer>
+</dialog>
+<div id="levels" hidden></div>
+<section id="cell" hidden>
+<input id="value" aria-label="单元格内容" autocomplete="off">
+<div><button id="apply">确定</button><button id="cancel">取消</button>
+<button data-action="addRow">＋行</button><button data-action="addCol">＋列</button>
+<button data-action="delRow">删行</button><button data-action="delCol">删列</button></div>
+</section>
+<main id="preview" tabindex="0" aria-label="Markdown 预览"><article></article></main>
+<section id="editor" hidden></section>
+<input type="file" id="filePicker" accept="image/png,image/jpeg,image/gif,image/webp,image/avif" multiple hidden>
+<dialog id="zoom" aria-label="查看大图"></dialog>
+<script type="application/octet-stream" id="mermaidBundle">/*mermaid*/</script>
+<script>/*app*/</script></body></html>
