@@ -1,0 +1,15 @@
+{
+  "name": "jujube-md",
+  "version": "2.3.2",
+  "description": "阅读和编辑 Markdown，支持 Mermaid、本地图片、表格和选区批注。",
+  "author": {"name":"Jujube"},
+  "mcpServers":"./.mcp.json",
+  "interface": {
+    "displayName":"Jujube Markdown",
+    "shortDescription":"在侧栏阅读和编辑 Markdown",
+    "longDescription":"支持阅读、即时编辑与源码模式。可离线查看 Mermaid、放大本地图片、粘贴截图、调整字号、汇总选区批注到对话草稿，点击表格增删行列，用大纲和搜索定位段落。保存时检查文件版本。",
+    "developerName":"Jujube",
+    "category":"Productivity",
+    "capabilities":["MCP file viewer"]
+  }
+}
