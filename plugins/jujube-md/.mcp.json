@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "jujube-md": {
+      "command":"node",
+      "args":["./server.cjs"],
+      "cwd":"."
+    }
+  }
+}
